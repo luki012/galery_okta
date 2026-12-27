@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section class="hero" id="gallery">
+
+        <div class="hero-title">
+            <h1>OKTA GALLERY</h1>
+            <p>Selamat Datang Di galeri Saya</p>
+        </div>
+
+    </section>
+
+    <div class="full-img" id="fullImgBox">
+        <img src="img/img1.jpg" id="fullImg">
+        <span onclick="closeFullImg()">X</span>
+    </div>
+
+
+    <div class="image-galery">
+        <img src="img/img1.jpg" onclick="openFullImg(this.src)">
+        <img src="img/img2.jpg" onclick="openFullImg(this.src)">
+        <img src="img/img3.jpg" onclick="openFullImg(this.src)">
+        <img src="img/img4.jpg" onclick="openFullImg(this.src)">
+        <img src="img/img5.jpg" onclick="openFullImg(this.src)">
+        <img src="img/img6.jpg" onclick="openFullImg(this.src)">
+        <img src="img/img7.jpg" onclick="openFullImg(this.src)">
+        <img src="img/img8.jpg" onclick="openFullImg(this.src)">
+    </div>
+
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <h2>OKTA GALLERY</h2>
+
+            <p class="footer-subtitle">
+                Terimakasih Mengunjungi MY GALLERY
+            </p>
+
+            <p class="footer-description">
+                Semoga Harimu Menyenangkan Dan Sukses Selalu.
+            </p>
+
+            <a href="#gallery" class="footer-link">
+                Gallery
+            </a>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                © 2026 Okta Gallery.
+                All rights reserved.
+            </p>
+        </div>
+
+    </footer>
+
+
+    <script>
+
+        var fullImgBox = document.getElementById("fullImgBox");
+        var fullImg = document.getElementById("fullImg");
+
+        function openFullImg(pic) {
+            fullImgBox.style.display = "flex";
+            fullImg.src = pic;
+        }
+        function closeFullImg() {
+            fullImgBox.style.display = "none";
+        }
+    </script>
+</body>
+
+</html>

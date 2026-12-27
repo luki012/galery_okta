@@ -1,0 +1,156 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+body{
+    background: #ecf4fb;
+}
+
+.image-galery{
+    width: 80%;
+    margin: 100px auto 50px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 3fr));
+    grid-gap: 30px;
+}
+
+.image-galery img{
+    width: 100%;
+    cursor: pointer;
+}
+
+.image-galery img:hover{
+    transform: scale(0.8) rotate(-15deg);
+    border-radius: 20px;
+    box-shadow: 0 32px 7px rgba(68,77,136,0.2);
+}
+
+.full-img{
+    width: 100%;
+    height: 100vh;
+    background: rgba(0,0,0,0.9);
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+}
+
+.full-img img{
+    width: 90%;
+    max-width: 500px;
+}
+
+.full-img span{
+    position: absolute;
+    top: 5%;
+    right: 5%;
+    font-size: 30px;
+    color: #fff;
+    cursor: pointer;
+}
+
+
+.hero {
+  background: #EDF5FC;
+  padding: 65px 20px 30px;
+  text-align: center;
+}
+
+.hero-title h1 {
+  color: #173D62;
+  font-size: 38px;
+  letter-spacing: 4px;
+  margin: 0 0 10px;
+  font-weight: 700;
+}
+
+.hero-title p {
+  color: #66839D;
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 45px 15px 25px;
+  }
+
+  .hero-title h1 {
+    font-size: 27px;
+    letter-spacing: 2px;
+  }
+}
+
+
+/* footer */
+
+
+/* FOOTER */
+.footer {
+  background: #173D62;
+  color: #FFFFFF;
+  padding: 50px 20px 20px;
+  text-align: center;
+  margin-top: 60px;
+}
+
+.footer-content h2 {
+  font-size: 24px;
+  letter-spacing: 3px;
+  margin: 0 0 10px;
+}
+
+.footer-subtitle {
+  color: #B8CADD;
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.footer-description {
+  color: #D5E3F0;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.footer-link {
+  display: inline-block;
+  color: #FFFFFF;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: .3s;
+}
+
+.footer-link:hover {
+  color: #7CC5DF;
+}
+
+.footer-bottom {
+  border-top: 1px solid #45627E;
+  margin-top: 35px;
+  padding-top: 20px;
+}
+
+.footer-bottom p {
+  color: #B8CADD;
+  font-size: 12px;
+  margin: 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .footer {
+    padding: 40px 15px 20px;
+  }
+
+  .footer-content h2 {
+    font-size: 21px;
+  }
+}
